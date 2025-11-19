@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"ad3124b1c56cf850","x":-340,"y":-300,"width":160,"height":55,"type":"text","text":"users\n-(owner)"},
+		{"id":"e06fe19ec95ea1e4","type":"text","text":"nodes","x":180,"y":-295,"width":100,"height":50},
+		{"id":"383913fe6fc88038","type":"text","text":"nodes_closure\n(ancestor/descendant)","x":180,"y":-180,"width":220,"height":60},
+		{"id":"81e833f32b8dd0a9","type":"text","text":"threads\n(thread_id)","x":-120,"y":-300,"width":160,"height":60},
+		{"id":"73ef3898d8563231","type":"text","text":"messages\n(source_message_id)","x":-120,"y":-180,"width":220,"height":60},
+		{"id":"af8c33b6202f99ee","type":"text","text":"memory_entries","x":-120,"y":-60,"width":220,"height":60}
+	],
+	"edges":[]
+}

@@ -1,0 +1,43 @@
+{
+	"nodes":[
+		{"id":"20b835e7137de2b8","type":"text","text":"**Pipeline ETL** (collecte des données marchés, financiers, extra-financiers).","x":-465,"y":-1380,"width":540,"height":80},
+		{"id":"de3bbe0ce71faa5c","type":"text","text":"**Sélection par critères quantitatifs**\nvolumes, résultats historiques.","x":-195,"y":-1060,"width":270,"height":100},
+		{"id":"63d59a1f55921c3d","type":"text","text":"**Sélection par critères qualitatifs**","x":-465,"y":-1060,"width":245,"height":100},
+		{"id":"678c6d941782a3f3","type":"text","text":"**Contrôle de diversification**\n    \n    Vérification sectorielle, géographique, et réduction des corrélations entre titres sélectionnés.","x":-465,"y":-811,"width":540,"height":180},
+		{"id":"7589fbb4bd2dc9d2","type":"text","text":"**Fusion des sélections**\n    \n    Agrégation des actions retenues des deux approches.","x":-465,"y":-580,"width":540,"height":160},
+		{"id":"1a14824755711924","type":"text","text":"Détéction des Red Flag","x":-465,"y":-360,"width":540,"height":80},
+		{"id":"2fb88ad7c5f8bd2b","type":"text","text":"**Scoring multicritère & hiérarchisation**\n    \n     Attribution d’un score composite à chaque titre selon pondération de critères qualitatifs et quantitatifs.","x":-465,"y":-240,"width":540,"height":154},
+		{"id":"c69ea9ac9eaee449","type":"text","text":"Création du Portefeuille optimisé","x":-465,"y":-20,"width":540,"height":60},
+		{"id":"801c4c3e742b01ac","type":"text","text":"**Backtesting / Simulation (optionnel mais recommandé)**\n    \n    Test du portefeuille proposé sur séries historiques pour évaluer robustesse et performance passée.","x":268,"y":-317,"width":886,"height":154},
+		{"id":"60a834a9f77631b7","type":"text","text":"**Reporting & suivi**\n    \n    Génération de rapports de performance (Sharpe, volatilité, rendement, drawdown).\n    Mise en place d’une boucle de feedback pour réajuster les sélections avec arrivées de nouvelles données ou changements contextuels.","x":268,"y":-115,"width":886,"height":190},
+		{"id":"057b34ac9a4f3977","type":"text","text":"Modélisation des donnée Power BI","x":1280,"y":-50,"width":320,"height":60},
+		{"id":"818f9ca169c29a80","type":"file","file":"Pasted image 20251111005707.png","x":-980,"y":-811,"width":400,"height":358},
+		{"id":"6e3628a2faae374d","type":"text","text":"**Ratios Financiers**\n- PER \n- Croissance BPA\n- Dette \n- ROE \n- etc. ","x":268,"y":-782,"width":275,"height":220},
+		{"id":"c579de4f06ca2664","type":"text","text":"**Résultats historiques**\n\n- VaR Roulante\n- ","x":576,"y":-782,"width":275,"height":110},
+		{"id":"6aaf25ae06d04bec","type":"text","text":"**Volumes**","x":879,"y":-782,"width":275,"height":60},
+		{"id":"6e6bad3b5ff1545a","type":"text","text":"**Validation & Qualification des données** (Contrôle de fiabilité, mises à jour, nettoyage et intégrité des sources.)","x":268,"y":-1066,"width":886,"height":86}
+	],
+	"edges":[
+		{"id":"2fda8a4560f102fa","fromNode":"20b835e7137de2b8","fromSide":"bottom","toNode":"63d59a1f55921c3d","toSide":"top"},
+		{"id":"6522c67bf9d65c8d","fromNode":"20b835e7137de2b8","fromSide":"bottom","toNode":"de3bbe0ce71faa5c","toSide":"top"},
+		{"id":"2c85d10c0f2b555b","fromNode":"818f9ca169c29a80","fromSide":"top","toNode":"63d59a1f55921c3d","toSide":"left"},
+		{"id":"fed60ec8b87c938d","fromNode":"63d59a1f55921c3d","fromSide":"bottom","toNode":"678c6d941782a3f3","toSide":"top"},
+		{"id":"b5d48c2e37b84bd3","fromNode":"de3bbe0ce71faa5c","fromSide":"bottom","toNode":"678c6d941782a3f3","toSide":"top"},
+		{"id":"c6d427cf62f29ff6","fromNode":"63d59a1f55921c3d","fromSide":"right","toNode":"de3bbe0ce71faa5c","toSide":"left"},
+		{"id":"e2de344580d006a0","fromNode":"de3bbe0ce71faa5c","fromSide":"left","toNode":"63d59a1f55921c3d","toSide":"right"},
+		{"id":"e0fae88f658f7817","fromNode":"1a14824755711924","fromSide":"bottom","toNode":"2fb88ad7c5f8bd2b","toSide":"top"},
+		{"id":"4a28638e56c30ffa","fromNode":"2fb88ad7c5f8bd2b","fromSide":"bottom","toNode":"c69ea9ac9eaee449","toSide":"top"},
+		{"id":"54bba6c8e3e2fa93","fromNode":"20b835e7137de2b8","fromSide":"bottom","toNode":"6e6bad3b5ff1545a","toSide":"top"},
+		{"id":"66332939dd6dec98","fromNode":"6e3628a2faae374d","fromSide":"top","toNode":"de3bbe0ce71faa5c","toSide":"bottom"},
+		{"id":"9aa1e27b7ea9a8bf","fromNode":"c579de4f06ca2664","fromSide":"top","toNode":"de3bbe0ce71faa5c","toSide":"bottom"},
+		{"id":"67c5acbc717cccb3","fromNode":"6aaf25ae06d04bec","fromSide":"top","toNode":"de3bbe0ce71faa5c","toSide":"bottom"},
+		{"id":"3363cd93e914f8f5","fromNode":"678c6d941782a3f3","fromSide":"bottom","toNode":"7589fbb4bd2dc9d2","toSide":"top"},
+		{"id":"b08298ee6d18e0ba","fromNode":"818f9ca169c29a80","fromSide":"bottom","toNode":"1a14824755711924","toSide":"left"},
+		{"id":"3ad018e331c82656","fromNode":"7589fbb4bd2dc9d2","fromSide":"bottom","toNode":"1a14824755711924","toSide":"top"},
+		{"id":"18a8a4f9466a5142","fromNode":"c579de4f06ca2664","fromSide":"bottom","toNode":"801c4c3e742b01ac","toSide":"top"},
+		{"id":"a937f32ab6ae958c","fromNode":"c69ea9ac9eaee449","fromSide":"right","toNode":"801c4c3e742b01ac","toSide":"left"},
+		{"id":"0af8b7f054ba8d9a","fromNode":"c69ea9ac9eaee449","fromSide":"right","toNode":"60a834a9f77631b7","toSide":"left"},
+		{"id":"94029c1d8a623a26","fromNode":"60a834a9f77631b7","fromSide":"right","toNode":"057b34ac9a4f3977","toSide":"left"},
+		{"id":"91021f9c575919d2","fromNode":"6e6bad3b5ff1545a","fromSide":"right","toNode":"057b34ac9a4f3977","toSide":"top"}
+	]
+}
